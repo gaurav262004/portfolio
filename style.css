@@ -1,0 +1,222 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background: linear-gradient(135deg,#1d2671,#c33764);
+color:white;
+}
+
+/* Navbar */
+
+header{
+padding:20px 80px;
+background:rgba(0,0,0,0.4);
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo span{
+color:#00f7ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:30px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#00f7ff;
+}
+
+
+/* Home Section */
+
+.home{
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+height:90vh;
+padding:40px;
+}
+
+.home h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.home span{
+color:#00f7ff;
+}
+
+.home h3{
+font-size:25px;
+margin-bottom:15px;
+}
+
+.home p{
+max-width:600px;
+margin-bottom:20px;
+}
+
+.image{
+margin-top:30px;
+}
+
+.image img{
+width:250px;
+border-radius:50%;
+border:4px solid #00f7ff;
+}
+
+
+/* Button */
+
+.btn{
+padding:12px 25px;
+background:#00f7ff;
+color:black;
+border-radius:25px;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+}
+
+.btn:hover{
+background:white;
+}
+
+
+/* Sections */
+
+section{
+padding:80px 10%;
+text-align:center;
+}
+
+.title{
+font-size:35px;
+margin-bottom:40px;
+}
+
+
+/* About */
+
+.about-box{
+max-width:700px;
+margin:auto;
+background:rgba(255,255,255,0.1);
+padding:30px;
+border-radius:10px;
+}
+
+
+/* Skills */
+
+.skills-container{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.skill{
+background:#00f7ff;
+color:black;
+padding:12px 25px;
+border-radius:20px;
+font-weight:500;
+transition:0.3s;
+}
+
+.skill:hover{
+transform:scale(1.1);
+}
+
+
+/* Projects */
+
+.project-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.card{
+background:rgba(255,255,255,0.1);
+padding:25px;
+width:250px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:rgba(255,255,255,0.2);
+}
+
+
+/* Contact */
+
+.contact-box{
+background:rgba(255,255,255,0.1);
+padding:30px;
+border-radius:10px;
+max-width:400px;
+margin:auto;
+}
+
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:20px;
+background:rgba(0,0,0,0.4);
+margin-top:40px;
+}
+
+
+/* Mobile Responsive */
+
+@media(max-width:768px){
+
+nav ul{
+display:none;
+}
+
+.home h1{
+font-size:35px;
+}
+
+.image img{
+width:200px;
+}
+
+.project-container{
+flex-direction:column;
+align-items:center;
+}
+
+}
